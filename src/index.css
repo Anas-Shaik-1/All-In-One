@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
-#colors-bar {
+#colors-bar,
+#home-nav {
     scrollbar-width: none;
 }
